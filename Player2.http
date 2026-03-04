@@ -1,0 +1,40 @@
+@Player2_HostAddress = http://localhost:5278
+
+### Create New User
+POST {{Player2_HostAddress}}/api/auth/register-and-login
+Content-Type: application/json
+
+### Login User
+POST {{Player2_HostAddress}}/api/auth/login
+Content-Type: application/json
+
+{
+  "userName": "user8e42a9c0",
+  "password": "9e5982eb416faA1!"
+}
+
+### Create New Video
+POST {{Player2_HostAddress}}/api/videos/transactional
+Content-Type: application/json
+Authorization: Bearer 
+
+{
+  "videoUrl": "https://storage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny1.mp4",
+  "videoType": "video/mp4",
+  "introStartTime": "00:00:10",
+  "introEndTime": "00:00:30",
+  "recapStartTime": null,
+  "recapEndTime": null,
+  "outroStartTime": "00:45:00"
+}
+
+### Get All Videos
+GET {{Player2_HostAddress}}/api/videos
+Accept: application/json
+Authorization: Bearer 
+
+
+### Get Video By Id
+GET {{Player2_HostAddress}}/api/videos/2
+Accept: application/json
+Authorization: Bearer 

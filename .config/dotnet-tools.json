@@ -1,0 +1,16 @@
+{
+  "version": 1,
+  "isRoot": true,
+  "tools": {
+    "csharpier": {
+      "version": "1.0.2",
+      "commands": ["csharpier"],
+      "rollForward": false
+    },
+    "dotnet-ef": {
+      "version": "7.0.7",
+      "commands": ["dotnet-ef"],
+      "rollForward": false
+    }
+  }
+}
