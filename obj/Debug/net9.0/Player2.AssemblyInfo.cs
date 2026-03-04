@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Player2")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+632d3670827728f15eaa4d1a0ac61dff5880ad93")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+c5dae27e281a7097eff0e798f077282356d1b94b")]
 [assembly: System.Reflection.AssemblyProductAttribute("Player2")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Player2")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
